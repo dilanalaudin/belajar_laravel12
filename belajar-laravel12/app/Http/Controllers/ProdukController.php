@@ -12,8 +12,8 @@ class ProdukController extends Controller
     public function index(Request $request)
     {
         $toko = [
-            'nama_toko'=> 'Toko Jeknjt',
-            'alamat' => 'Jl israel Hama hutabarat',
+            'nama_toko'=> 'Market kita',
+            'alamat' => 'Jl. Merdeka No. 123',
             'type' => 'Ruko'
         ];
 

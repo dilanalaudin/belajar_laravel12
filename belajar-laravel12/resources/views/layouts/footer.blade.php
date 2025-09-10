@@ -12,5 +12,5 @@
         }
 </style>
 <div class="footer">
-    <span>Copyright jeknjt laravel</span>
+    <span>Copyright dilan laravel</span>
 </div>

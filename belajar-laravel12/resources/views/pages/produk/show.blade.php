@@ -82,7 +82,7 @@
 
                     @empty
                         <tr>
-                            <td colspan="5" class="text-center">Data yang kamu cari gak ada ya sayangg</td>
+                            <td colspan="5" class="text-center">Data yang kamu cari gak ada</td>
                         </tr>
                     @endforelse
 
